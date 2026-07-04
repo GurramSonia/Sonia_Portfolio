@@ -1,0 +1,3 @@
+- Verify the project structure and keep the portfolio implementation aligned with the requested sections.
+- Prefer a polished, recruiter-friendly React + Tailwind experience with smooth animations and responsive behavior.
+- Keep the site performant and accessible.
