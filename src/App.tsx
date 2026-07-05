@@ -38,7 +38,7 @@ import {
   SiTrivy,
   SiReact
 } from 'react-icons/si';
-import { GiShieldBounces, GiCube } from 'react-icons/gi';
+import { GiCube } from 'react-icons/gi';
 
 const navItems = ['Home', 'About', 'Skills', 'Experience', 'Projects', 'Certifications', 'Education', 'Contact'];
 
