@@ -263,9 +263,6 @@ function App() {
 
           <section className="mx-auto grid max-w-7xl gap-14 px-6 py-24 lg:grid-cols-[1.1fr_0.9fr] lg:px-8 lg:py-32">
             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="space-y-8">
-              <div className="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 text-sm text-cyan-300">
-                <GiShieldBounces /> Available for impactful DevOps roles
-              </div>
               <div className="space-y-4">
                 <h1 className="text-4xl font-semibold leading-tight sm:text-6xl">Gurramavari Sonia</h1>
                 <p className="text-2xl font-medium text-slate-300 sm:text-3xl">DevOps Engineer</p>
@@ -538,10 +535,10 @@ function App() {
                 <a href="mailto:soniagurramvari@gmail.com" className="flex items-center gap-3 transition hover:text-cyan-300">
                   <FaEnvelope className="text-cyan-300" /> soniagurramvari@gmail.com
                 </a>
-                <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" className="flex items-center gap-3 transition hover:text-cyan-300">
+                <a href="https://www.linkedin.com/in/gurramavari-sonia/" target="_blank" rel="noreferrer" className="flex items-center gap-3 transition hover:text-cyan-300">
                   <FaLinkedin className="text-cyan-300" /> LinkedIn Profile
                 </a>
-                <a href="https://github.com/" target="_blank" rel="noreferrer" className="flex items-center gap-3 transition hover:text-cyan-300">
+                <a href="https://github.com/GurramSonia" target="_blank" rel="noreferrer" className="flex items-center gap-3 transition hover:text-cyan-300">
                   <FaGithub className="text-cyan-300" /> GitHub Profile
                 </a>
                 <div className="flex items-center gap-3"><FaMapMarkerAlt className="text-cyan-300" /> Bengaluru, Karnataka</div>
@@ -565,8 +562,8 @@ function App() {
             <div className="flex flex-wrap gap-4">
               <a href="#home" className="hover:text-cyan-300">Back to Top</a>
               <a href="/Sonia_Resume.pdf" className="hover:text-cyan-300">Resume</a>
-              <a href="https://github.com/" target="_blank" rel="noreferrer" className="hover:text-cyan-300">GitHub</a>
-              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" className="hover:text-cyan-300">LinkedIn</a>
+              <a href="https://github.com/GurramSonia" target="_blank" rel="noreferrer" className="hover:text-cyan-300">GitHub</a>
+              <a href="https://www.linkedin.com/in/gurramavari-sonia/" target="_blank" rel="noreferrer" className="hover:text-cyan-300">LinkedIn</a>
             </div>
           </div>
         </footer>
